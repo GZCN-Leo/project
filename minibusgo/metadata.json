@@ -1,0 +1,7 @@
+{
+  "name": "MinibusGo",
+  "description": "Real-time minibus tracking, crowd reporting, and route planning for Hong Kong.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
